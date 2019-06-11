@@ -3,7 +3,7 @@
    - Luyện thực hành ( 6 days )  - thi + minamikawa 
    - Bắt tay viết giao diện cơ bản ( 1 tuần ) - thi + minamikawa 
 2. Tìm hiểu go 
-   - Tập hợp tài liệu ( 2-3 days) - minamikawa
+   - [Tập hợp tài liệu ( 2-3 days) - minamikawa](https://github.com/chinhpledu/hh/wiki/T%C3%A0i-li%E1%BB%87u-go---websocket)
    - Tiến hành học và tập viết websocket (2 tuần ) - thi + minamikawa
    - Bắt tay viết API server 
 3. Thiết kế hệ thống 

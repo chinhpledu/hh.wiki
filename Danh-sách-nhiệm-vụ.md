@@ -1,5 +1,5 @@
 1. Tìm hiểu react - native cơ bản 
-   - Tập hợp tài liệu ( 2-3 days) - thi 
+   - [Tập hợp tài liệu ( 2-3 days) - thi ](https://github.com/chinhpledu/hh/wiki/T%C3%A0i-li%E1%BB%87u-react-native)
    - Luyện thực hành ( 6 days )  - thi + minamikawa 
    - Bắt tay viết giao diện cơ bản ( 1 tuần ) - thi + minamikawa 
 2. Tìm hiểu go 

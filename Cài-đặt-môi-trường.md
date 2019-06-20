@@ -26,3 +26,21 @@ git clone https://github.com/chinhpledu/hh.git hh
 
 cd hh 
 
+docker-compose up -d 
+
+Sau khi chạy xong:
+
+docker ps 
+
+Sẽ thấy có 2 container là mysql và hh_chat đang chạy :
+
+CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                    NAMES
+
+Để vào 1 container nào đó : 
+
+docker exec -it {container id} bash 
+
+Ví dụ : 
+
+  docker exec -it 4673edae64aa bash 
+ 
